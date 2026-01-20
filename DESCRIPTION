@@ -13,3 +13,5 @@ Imports:
     patchwork,
     rms,
     survival
+URL: https://github.com/TianshuGu/rcsCoxViz
+BugReports: https://github.com/TianshuGu/rcsCoxViz/issues
